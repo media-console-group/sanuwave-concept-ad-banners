@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SANUWAVE Health, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  SANUWAVE Health, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/sanuwave-ir-concept/
+  Styled from the company's own CORPORATE website (https://sanuwave.com/), not the IR
+  landing page that Concepts A-C are built from: its navy header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. Sanuwave's build uses: 1 hero + card -> 2 photo cards -> 3 wave band -> 4 white section.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Sanuwave's build: beach hero + card, photo cards, dark wave band, white performance section. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="SANUWAVE Health, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1: Hero -->
+    <section class="slide sw-hero" data-index="0">
+      <!-- Module: homepage hero (beach photo under the site's left navy gradient, Ubuntu 700 headline, white UltraMIST
+           card). Facts: 10-K FY2025 (510(k) K140782, wound healing and debridement). -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Homepage image from sanuwave.com: a family walking hand in hand on a beach">
+      <div class="sw-copy">
+        <h2>Promoting the body&rsquo;s regenerative process</h2>
+        <p>FDA cleared ultrasound delivered through saline mist</p>
+      </div>
+      <div class="sw-card">
+        <p class="sw-ct">UltraMIST<sup>&reg;</sup> System</p>
+        <p>Non-contact ultrasound for wound healing and debridement, FDA 510(k) cleared.</p>
+      </div>
+    </section>
+
+    <!-- Slide 2: Photo cards -->
+    <section class="slide sw-white" data-index="1">
+      <!-- Module: "Promoting healing at the Cellular Level" photo cards (rounded photo, navy bottom gradient, kicker +
+           title). Facts: 10-K (CPT 97610); deck June 2026 (active systems). -->
+      <h2 class="sw-h">Promoting healing at the cellular level</h2>
+      <div class="sw-pc" style="top:62px"><img src="assets/nurse.jpg" alt="Photo from sanuwave.com: a clinician with an older patient"><div class="sw-pt"><p class="sw-k">FOR PROVIDERS</p><p class="sw-t">Medicare reimbursed under CPT 97610</p></div></div>
+      <div class="sw-pc" style="top:238px"><img src="assets/patients.jpg" alt="Photo from sanuwave.com: an older couple embracing at sunset"><div class="sw-pt"><p class="sw-k">IN THE FIELD</p><p class="sw-t">1,382 active systems, end of Q1 2026</p></div></div>
+    </section>
+
+    <!-- Slide 3: Dark wave band -->
+    <section class="slide sw-dark" data-index="2">
+      <!-- Module: the site's dark wave band ("Innovative Technology, Proven Results"). Facts: deck June 2026; 10-K (patents). -->
+      <img class="sw-waves" src="assets/waves.jpg" alt="">
+      <div class="sw-dcopy">
+        <p class="sw-k">THE SANUWAVE<sup>&reg;</sup> DIFFERENCE</p>
+        <h2>Innovative technology, a clinical record</h2>
+        <div class="sw-grid">
+          <div><p class="sw-v">18</p><p class="sw-l">Peer-reviewed clinical studies</p></div>
+          <div><p class="sw-v">8</p><p class="sw-l">Randomized controlled trials</p></div>
+          <div><p class="sw-v">~325K</p><p class="sw-l">UltraMIST procedures in 2025</p></div>
+          <div><p class="sw-v">60+</p><p class="sw-l">Patents issued or pending</p></div>
+        </div>
+        <p class="sw-note">Study counts per the company&rsquo;s June 2026 investor deck.</p>
+      </div>
+    </section>
+
+    <!-- Slide 4: Performance -->
+    <section class="slide sw-white sw-perf" data-index="3">
+      <!-- Module: white content section with the site's navy headings and rounded white card. Facts: Mar 26, 2026
+           release (FY2025); Q1-Q3 2026 releases (applicator revenue up year over year each quarter). -->
+      <h2 class="sw-h">A record 2025</h2>
+      <div class="sw-big"><p class="sw-v">$44.1M</p><p class="sw-l">2025 revenue, a company record, up 35% from 2024</p></div>
+      <div class="sw-row">
+        <div><p class="sw-v">77.1%</p><p class="sw-l">Gross margin, 2025</p></div>
+        <div><p class="sw-v">58%</p><p class="sw-l">Of 2025 revenue from consumables</p></div>
+      </div>
+      <p class="sw-note">Single-use applicator revenue rose year over year in every quarter of 2026.</p>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="SANUWAVE Health, Inc." width="96" height="24">
+    <span id="ticker">NASDAQ:&nbsp;SNWV</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Providers and field"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Clinical record"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Performance"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>UltraMIST is FDA 510(k) cleared for wound healing and debridement. Figures are company-reported; Medicare payment rules can change. Forward-looking statements; see SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
